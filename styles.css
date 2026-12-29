@@ -1,0 +1,260 @@
+
+:root {
+    --primary: #123456;
+    --primary-light: #e8f0f8;
+    --background: #f5f7fa;
+    --white: #ffffff;
+    --text: #243447;
+    --muted: #64748b;
+    --border: #dce3eb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Encabezado */
+
+.header {
+    background-color: var(--primary);
+    padding: 20px 24px;
+}
+
+.header-container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.brand {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.brand span {
+    font-size: 15px;
+    font-weight: normal;
+    margin-left: 10px;
+    opacity: 0.85;
+}
+
+/* Contenedor principal */
+
+.container {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    flex: 1;
+}
+
+/* Presentación */
+
+.hero {
+    text-align: center;
+    padding: 30px 0 40px;
+}
+
+.status {
+    display: inline-block;
+    background-color: var(--primary-light);
+    color: var(--primary);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    color: var(--primary);
+    font-size: 36px;
+    line-height: 1.3;
+    margin: 20px 0 12px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* Secciones de información */
+
+.information,
+.legal-content {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 32px;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--primary);
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.information p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tarjetas de documentación */
+
+.documents {
+    margin-bottom: 24px;
+}
+
+.document-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 14px;
+    text-decoration: none;
+    color: var(--text);
+    transition: background-color 0.2s,
+                border-color 0.2s,
+                box-shadow 0.2s;
+}
+
+.document-card:hover {
+    background-color: var(--primary-light);
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(18, 52, 86, 0.08);
+}
+
+.document-card h3 {
+    font-size: 17px;
+    margin: 0 0 4px;
+}
+
+.document-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+}
+
+.arrow {
+    color: var(--primary);
+    font-size: 24px;
+}
+
+/* Páginas legales */
+
+.legal-content h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-top: 0;
+}
+
+.legal-content h2 {
+    margin-top: 30px;
+}
+
+.legal-content a,
+.back-link {
+    color: var(--primary);
+    overflow-wrap: anywhere;
+}
+
+.updated-date {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:focus-visible {
+    outline: 3px solid #3978b5;
+    outline-offset: 4px;
+}
+
+/* Pie de página */
+
+.footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 24px;
+}
+
+.footer p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.footer p:last-child {
+    font-size: 12px;
+    opacity: 0.75;
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 16px 20px;
+    }
+
+    .brand span {
+        display: block;
+        margin-left: 0;
+    }
+
+    .container {
+        padding: 24px 16px;
+    }
+
+    .hero {
+        padding: 20px 0 30px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .information,
+    .legal-content {
+        padding: 20px;
+    }
+
+    .document-card {
+        padding: 16px;
+    }
+
+    .legal-content h1 {
+        font-size: 25px;
+    }
+}
